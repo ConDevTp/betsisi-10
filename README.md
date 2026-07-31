@@ -42,7 +42,7 @@ Crafted with **HTML, CSS, JavaScript, Flexbox, Bootstrap, and FontAwesome**, des
 
 </div>
 
-🔗 **[Live Demo](https://betsisi-10.pages.dev)**
+🔗 **[Live Demo](https://template-37-b.vercel.app)**
 
 ---
 
